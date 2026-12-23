@@ -1,0 +1,16 @@
+{
+  "passenger": {
+    "version": "1.1.0",
+    "build": 2,
+    "force": false,
+    "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
+    "notes": "• Sincronización en tiempo real en la nube (Firebase)\n• Tarifas en USD y Bolívares (Bs)\n• Detección automática de actualizaciones"
+  },
+  "driver": {
+    "version": "1.1.0",
+    "build": 2,
+    "force": false,
+    "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
+    "notes": "• Modelo de suscripción (0% comisión, 100% ganancia para el conductor)\n• Alerta sonora al recibir solicitudes de viaje\n• Navegación directa en Google Maps y resumen en USD/Bs"
+  }
+}
