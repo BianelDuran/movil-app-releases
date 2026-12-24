@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.3.0",
-    "build": 4,
+    "version": "1.4.0",
+    "build": 5,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Nuevo mapa estilo moderno (Esri World Street Map)\n• Botón de actualización automática corregido para Android 11+"
+    "notes": "• Nuevo mapa OSM Humanitarian más limpio, detallado e ilimitado\n• Botón de actualización automática directo"
   },
   "driver": {
-    "version": "1.3.0",
-    "build": 4,
+    "version": "1.4.0",
+    "build": 5,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Nuevo mapa estilo moderno (Esri World Street Map)\n• Botón de actualización automática corregido para Android 11+"
+    "notes": "• Servicio nativo en segundo plano para sonar y notificar sobre otras apps\n• Flujo exacto de mapa (Partida/Destino -> Conductor/Partida -> Partida/Destino -> Google Maps)\n• Nuevo mapa OSM Humanitarian detallado"
   }
 }
