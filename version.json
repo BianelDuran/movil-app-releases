@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.5.0",
-    "build": 6,
+    "version": "1.6.0",
+    "build": 7,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Mapa nativo Google Maps optimizado ($0 consumo en rutas y sugerencias)\n• Mejoras de estabilidad y rendimiento"
+    "notes": "• Nuevo mapa vectorial de alta calidad (OpenFreeMap Bright, 100% gratuito e ilimitado)\n• Sin requisitos de API key ni facturación"
   },
   "driver": {
-    "version": "1.5.0",
-    "build": 6,
+    "version": "1.6.0",
+    "build": 7,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Mapa nativo Google Maps optimizado ($0 consumo en rutas)\n• Flujo completo de Partida/Destino y navegación externa en Google Maps"
+    "notes": "• Nuevo mapa vectorial de alta calidad (OpenFreeMap Bright, 100% gratuito e ilimitado)\n• Flujo completo de Partida/Destino y navegación externa en Google Maps"
   }
 }
