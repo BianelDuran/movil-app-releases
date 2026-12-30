@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.4.0",
-    "build": 5,
+    "version": "1.5.0",
+    "build": 6,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Nuevo mapa OSM Humanitarian más limpio, detallado e ilimitado\n• Botón de actualización automática directo"
+    "notes": "• Mapa nativo Google Maps optimizado ($0 consumo en rutas y sugerencias)\n• Mejoras de estabilidad y rendimiento"
   },
   "driver": {
-    "version": "1.4.0",
-    "build": 5,
+    "version": "1.5.0",
+    "build": 6,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Servicio nativo en segundo plano para sonar y notificar sobre otras apps\n• Flujo exacto de mapa (Partida/Destino -> Conductor/Partida -> Partida/Destino -> Google Maps)\n• Nuevo mapa OSM Humanitarian detallado"
+    "notes": "• Mapa nativo Google Maps optimizado ($0 consumo en rutas)\n• Flujo completo de Partida/Destino y navegación externa en Google Maps"
   }
 }
