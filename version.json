@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.8.0",
-    "build": 9,
+    "version": "1.9.0",
+    "build": 10,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Nueva capa Mapa de Transporte Público (OSM ÖPNV) con selector de estilos\n• Historial mejorado con filtros y detalle de cada viaje\n• Nuevas secciones: Mi Perfil con lugares frecuentes y Ayuda y Soporte"
+    "notes": "• Mapa en caché de disco para carga instantánea y zoom más cercano\n• Nuevo pin estético de ubicación del pasajero\n• Transición inmediata al ser aceptado tu viaje"
   },
   "driver": {
-    "version": "1.8.0",
-    "build": 9,
+    "version": "1.9.0",
+    "build": 10,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Nueva capa Mapa de Transporte Público (OSM ÖPNV) con selector de estilos\n• Ganancias reales por período (Hoy / Semana / Mes / Total) + gráfico de 7 días\n• Nuevas secciones: Historial de Viajes completo, Mi Perfil y Plan, y Soporte"
+    "notes": "• Notificación y sonido en segundo plano (incluso usando otras apps como Facebook)\n• Flujo de aceptación de viaje corregido con transición directa a navegación\n• Mapa en caché de disco, zoom más cercano y pin estético de carro/moto"
   }
 }
