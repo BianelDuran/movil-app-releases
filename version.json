@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.9.0",
-    "build": 10,
+    "version": "1.10.0",
+    "build": 11,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Mapa en caché de disco para carga instantánea y zoom más cercano\n• Nuevo pin estético de ubicación del pasajero\n• Transición inmediata al ser aceptado tu viaje"
+    "notes": "• Sincronización directa con servidor al buscar conductor (transición inmediata al aceptar)\n• Navegación protegida contra pantallas duplicadas"
   },
   "driver": {
-    "version": "1.9.0",
-    "build": 10,
+    "version": "1.10.0",
+    "build": 11,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Notificación y sonido en segundo plano (incluso usando otras apps como Facebook)\n• Flujo de aceptación de viaje corregido con transición directa a navegación\n• Mapa en caché de disco, zoom más cercano y pin estético de carro/moto"
+    "notes": "• Corrección definitiva al aceptar viajes (sin carreras de ventana ni silencios al aceptar)\n• Botón con indicador de carga e inicio directo de navegación\n• Reanudación automática si ya tienes un viaje en curso"
   }
 }
