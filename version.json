@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.7.0",
-    "build": 8,
+    "version": "1.8.0",
+    "build": 9,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Actualización interna sin abrir navegador ni dejar archivos acumulados\n• Rutas trazadas por calles reales (OSRM + respaldo automático)\n• Limpieza automática de solicitudes expiradas"
+    "notes": "• Nueva capa Mapa de Transporte Público (OSM ÖPNV) con selector de estilos\n• Historial mejorado con filtros y detalle de cada viaje\n• Nuevas secciones: Mi Perfil con lugares frecuentes y Ayuda y Soporte"
   },
   "driver": {
-    "version": "1.7.0",
-    "build": 8,
+    "version": "1.8.0",
+    "build": 9,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Actualización interna sin abrir navegador ni dejar archivos acumulados\n• Filtro anti-viajes fantasma (solicitudes expiradas >5 min no suenan)\n• Rutas trazadas por calles reales desde la vista previa de solicitud"
+    "notes": "• Nueva capa Mapa de Transporte Público (OSM ÖPNV) con selector de estilos\n• Ganancias reales por período (Hoy / Semana / Mes / Total) + gráfico de 7 días\n• Nuevas secciones: Historial de Viajes completo, Mi Perfil y Plan, y Soporte"
   }
 }
