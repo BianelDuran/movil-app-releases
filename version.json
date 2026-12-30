@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.11.0",
-    "build": 12,
+    "version": "1.12.0",
+    "build": 13,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Corrección definitiva del mapa (evita desaparición al acercarse + respaldo OSM en caché)\n• Límite seguro de zoom y pines estéticos"
+    "notes": "• Reanudación automática de viaje activo al cerrar y volver a abrir la app\n• Sincronización directa en tiempo real con el conductor"
   },
   "driver": {
-    "version": "1.11.0",
-    "build": 12,
+    "version": "1.12.0",
+    "build": 13,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Corrección definitiva del mapa (evita pantalla gris cuando conductor y pasajero están cerca)\n• Caché en disco con respaldo automático en OSM y zoom estabilizado"
+    "notes": "• Reanudación automática garantizada de viaje activo sin depender de índices compuestos\n• Mapa de Transporte optimizado en caché y navegación estable"
   }
 }
