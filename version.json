@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.6.0",
-    "build": 7,
+    "version": "1.7.0",
+    "build": 8,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Nuevo mapa vectorial de alta calidad (OpenFreeMap Bright, 100% gratuito e ilimitado)\n• Sin requisitos de API key ni facturación"
+    "notes": "• Actualización interna sin abrir navegador ni dejar archivos acumulados\n• Rutas trazadas por calles reales (OSRM + respaldo automático)\n• Limpieza automática de solicitudes expiradas"
   },
   "driver": {
-    "version": "1.6.0",
-    "build": 7,
+    "version": "1.7.0",
+    "build": 8,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Nuevo mapa vectorial de alta calidad (OpenFreeMap Bright, 100% gratuito e ilimitado)\n• Flujo completo de Partida/Destino y navegación externa en Google Maps"
+    "notes": "• Actualización interna sin abrir navegador ni dejar archivos acumulados\n• Filtro anti-viajes fantasma (solicitudes expiradas >5 min no suenan)\n• Rutas trazadas por calles reales desde la vista previa de solicitud"
   }
 }
