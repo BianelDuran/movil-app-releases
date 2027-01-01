@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.12.0",
-    "build": 13,
+    "version": "1.13.0",
+    "build": 14,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Reanudación automática de viaje activo al cerrar y volver a abrir la app\n• Sincronización directa en tiempo real con el conductor"
+    "notes": "• Limpieza técnica: eliminación de código y dependencias obsoletas para una app más liviana y rápida"
   },
   "driver": {
-    "version": "1.12.0",
-    "build": 13,
+    "version": "1.13.0",
+    "build": 14,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Reanudación automática garantizada de viaje activo sin depender de índices compuestos\n• Mapa de Transporte optimizado en caché y navegación estable"
+    "notes": "• Limpieza técnica: eliminación de código y dependencias obsoletas para una app más liviana y rápida"
   }
 }
