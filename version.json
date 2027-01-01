@@ -1,16 +1,16 @@
 {
   "passenger": {
-    "version": "1.13.0",
-    "build": 14,
+    "version": "1.14.0",
+    "build": 15,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Pasajero.apk",
-    "notes": "• Limpieza técnica: eliminación de código y dependencias obsoletas para una app más liviana y rápida"
+    "notes": "• Caché de tarifas, tasa y rutas para respuesta instantánea\n• Conductores disponibles visibles en el mapa cada 120s y animación fluida en viaje\n• Pin arrastrable en mapa, lugares de Barquisimeto/Lara, destinos recientes y botón Compartir viaje"
   },
   "driver": {
-    "version": "1.13.0",
-    "build": 14,
+    "version": "1.14.0",
+    "build": 15,
     "force": false,
     "apkUrl": "https://github.com/BianelDuran/movil-app-releases/raw/main/Movil_Conductor.apk",
-    "notes": "• Limpieza técnica: eliminación de código y dependencias obsoletas para una app más liviana y rápida"
+    "notes": "• Ahorro inteligente de Firebase (GPS solo escribe si te mueves >=150m; 12s en viaje activo)\n• Caché de historial, ganancias, planes y tasa USD/Bs\n• Reporte de pago de suscripción directo desde la app"
   }
 }
